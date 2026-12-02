@@ -52,6 +52,12 @@ If you don't have `uv`, install it first.
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
+If `curl` is not available on your system, use `wget` instead:
+
+```sh
+wget -qO- https://astral.sh/uv/install.sh | sh
+```
+
 Then, install the required dependencies by running:
 
 ```sh
